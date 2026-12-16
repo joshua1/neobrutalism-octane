@@ -1,5 +1,11 @@
 {
-  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.tsrx", "vite.config.ts"],
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/**/*.tsrx",
+    "vite.config.ts",
+    "env.d.ts"
+  ],
   "exclude": ["node_modules", "src/scripts"],
 
   "tsrx": {
