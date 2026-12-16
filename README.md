@@ -16,6 +16,15 @@ Visit [docs](https://neobrutalism-octane.vercel.app/docs) to get started. Compon
 pnpm dlx shadcn@latest add https://neobrutalism-octane.vercel.app/r/button.json
 ```
 
+## Development
+
+```sh
+pnpm install
+pnpm dev   # http://localhost:4300
+```
+
+Environment variables are declared in [`.env.schema`](.env.schema) and checked by [varlock](https://varlock.dev): `pnpm dev` and `pnpm preview` run through `varlock run`, and `pnpm exec varlock load` validates them (secrets redacted). None are required. Put local values, such as `GH_API_KEY` for the navbar's star count, in the git-ignored `.env.local`. varlock also writes `env.d.ts`, the types for `process.env` and `import.meta.env`, which is git-ignored too.
+
 ## About 
 
 I created this collection of components for people who want to learn more about neobrutalism style and to help them get started with creating neobrutalism layouts.

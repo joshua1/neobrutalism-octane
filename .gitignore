@@ -13,6 +13,11 @@ dist
 # Personal notes
 /note.md
 
-# Vercel CLI's project link and OIDC token
+# Vercel CLI's project link
 .vercel
-.env*
+
+# Local env values (secrets, the Vercel OIDC token) and the types varlock
+# generates. .env.schema and any non-secret .env are committed.
+.env.local
+.env.*.local
+env.d.ts
